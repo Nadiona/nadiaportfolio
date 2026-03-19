@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <link rel="stylesheet" href="mobile.css">
+     
+     <script src="mobile.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniVerse</title>
+      <ul class="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="user_study.html">User Study</a></li>
+            <li><a href="mobile.html">Mobile App</a></li>
+
+          
+          </ul>
+          <hr>
+</head>
+<body>
+
+  <section id="title">
+
+   <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <span>UniVerse</span>
+      <span>UniVerse</span>
+      <span>UniVerse</span>
+      <span>UniVerse</span>
+      <span>UniVerse</span>
+      <span>UniVerse</span>
+      
+
+    </div>
+  </div>
+
+  </section>
+
+  
+  <section class="architecture">
+  <h2>Offline-First Architecture & Local Database</h2>
+     <p> An app for University students to track and manage their tasks/exams. </p>
+    <p>
+      Universe was designed as an <strong>offline-first Android application</strong>.
+      All core features remain functional without an internet connection, allowing
+      students to manage tasks and exams reliably in any environment.
+    </p>
+
+    <p>
+      The application uses a <strong>local SQLite database</strong> implemented
+      with Android’s <strong>Room persistence library</strong>. 
+
+
+    </p>
+
+    <p>      Tasks, exams, priorities, and weekly goals are stored locally on the device.</p>
+
+    <p>
+      Full <strong>CRUD operations</strong> (Create, Read, Update, Delete) are supported
+      and managed through the MVVM architecture, with ViewModels exposing reactive
+      state using StateFlow.
+    </p>
+
+    <p>
+      User settings and profile information are persisted using
+      <strong>DataStore</strong>, ensuring data consistency across app restarts.
+    </p>
+
+    <div class="functions">
+
+    <h3>Main functions</h3>
+      <ul>
+    <li> registration/login</li>
+    <li> add tasks/exams</li>
+    <li> study streak</li>
+    <li> productivity</li>
+    
+    
+     </ul>
+
+ </div>
+
+</section>
+
+
+
+
+  <section class="download">
+  <div class="content">
+    <h2> Download the App</h2>
+    <p>
+      You can download and install the Universe Android app using the link below.
+      (Android devices only)
+    </p>
+
+    <a href="https://github.com/Nadiona/UniVerse-/releases/download/v1.0/UniVerse.apk" download class="download-btn">
+      Download Universe APK
+    </a>
+
+    <p class="note">
+      If prompted, allow installation from unknown sources on your device and Enjoy our APP.
+    </p>
+  </div>
+</section>
+
+
+
+
+
+<section class="screens">
+
+  
+ <h2> User Flow </h2>
+
+ <!-- Dashboard screen -->
+
+<div class="screen fade-element">
+  <img src="Screens/dashboard.png" alt="Dashboard Screen">
+  <h4> Dashboard </h4>
+   <p>Overview of daily progress, overdue tasks, and upcoming deadlines.</p>
+</div>
+
+
+
+  <!-- Planner screen -->
+   <div class="screen fade-element">
+    <img src="Screens/planner.png" alt="Planner screen">
+    <h4> Planner</h4>
+    <p>Task list with priorities, edit/delete actions, and weekly planning.</p>
+
+   </div>
+
+
+   <!-- Calendar Screen -->
+    <div class="screen fade-element">
+      <img src="Screens/calendar.png" alt="Calendar Screen">
+      <h4> Calendar </h4>
+      <p>Monthly calendar highlighting exams and assignment deadlines.</p>
+   </div>
+
+
+<!-- Profile Screen -->
+ <div class="screen fade-element">
+  <img src="Screens/profile.png" alt="profile">
+  <h4>Profile</h4>
+  <p>Productivity statistics, completed/pending/overdue tasks</p>
+ </div>
+</section>
+
+
+<!-- EXAM MODE -->
+<section class="examMode">
+  <div class="exam_header ">
+  <h2>Exam Mode</h2>
+  <p>In exam mode all the screens completely focus on exams to give complete priority </p>
+</div>
+
+<!-- dashboard exam screen -->
+<div class="exam fade-element">
+  <img src="Screens/exam1.png" alt=" Exam Dashboard Screen">
+  <h4> Exam Dashboard </h4>
+</div>
+
+
+<!-- calendar exam screen -->
+<div class="exam fade-element">
+  <img src="Screens/exam4.png" alt="Exam Calendar Screen">
+   <h4> Exam Calendar </h4>
+</div>
+
+
+<!-- profile exam screen -->
+<div class="exam fade-element">
+  <img src="Screens/exam3.png" alt="Exam Profile Screen">
+   <h4> Exam Profile</h4>
+</div>
+
+
+</section>
+   
+</body>
+</html>
